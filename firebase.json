@@ -1,0 +1,8 @@
+{
+  "firestore": {
+    "database": "(default)",
+    "location": "asia-east1",
+    "rules": "firebase deploy --only firestore:rules",
+    "indexes": "firebase deploy --only firestore:indexes"
+  }
+}
